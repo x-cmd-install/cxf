@@ -14,11 +14,11 @@ x install cxf
 
 ## Code insight
 
-Total: **872,369** lines of code across **10008** files in the top 5 languages.
+Total: **872,373** lines of code across **10008** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 737,796 | 202,512 | 151,625 | 7748 |
+| Java | 737,800 | 202,514 | 151,625 | 7748 |
 | Xml | 122,756 | 33,655 | 2,625 | 2172 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
@@ -46,18 +46,22 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2901 · **Open PRs**: 18 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20248
+- **Releases**: 0 · **Merged PRs**: 2902 · **Open PRs**: 19 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20249
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 122 | 4 | 0 | 0 | 117 |
-| last60d | 2026-09-30 | 0 | 233 | 5 | 0 | 0 | 260 |
-| 90d | 2026-08-31 | 0 | 334 | 5 | 0 | 0 | 350 |
-| last180d | 2026-06-02 | 0 | 547 | 7 | 0 | 0 | 592 |
-| 360d | 2025-12-04 | 0 | 887 | 16 | 0 | 0 | 1084 |
-| last720d | 2024-12-09 | 0 | 1327 | 16 | 0 | 0 | 1780 |
+| 30d | 2026-10-31 | 0 | 122 | 5 | 0 | 0 | 118 |
+| last60d | 2026-10-01 | 0 | 233 | 6 | 0 | 0 | 261 |
+| 90d | 2026-09-01 | 0 | 329 | 6 | 0 | 0 | 351 |
+| last180d | 2026-06-03 | 0 | 544 | 8 | 0 | 0 | 593 |
+| 360d | 2025-12-05 | 0 | 888 | 17 | 0 | 0 | 1085 |
+| last720d | 2024-12-10 | 0 | 1327 | 17 | 0 | 0 | 1774 |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/cxf). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -68,4 +72,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:58:51Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:58:55Z._
