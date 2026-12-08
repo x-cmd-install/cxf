@@ -14,19 +14,19 @@ x install cxf
 
 ## Code insight
 
-Total: **873,364** lines of code across **10017** files in the top 5 languages.
+Total: **873,597** lines of code across **10017** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 738,809 | 202,815 | 151,808 | 7757 |
-| Xml | 122,738 | 33,658 | 2,624 | 2172 |
+| Java | 739,018 | 202,856 | 151,834 | 7757 |
+| Xml | 122,762 | 33,662 | 2,624 | 2172 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
 | JavaScript | 1,827 | 609 | 320 | 26 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8 / 10**
+Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
@@ -42,26 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 932 · **Forks**: 1,493 · **Open issues**: 0 · **Contributors**: 259
+- **Stars**: 932 · **Forks**: 1,497 · **Open issues**: 0 · **Contributors**: 259
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2926 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20280
+- **Releases**: 0 · **Merged PRs**: 2933 · **Open PRs**: 25 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20286
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 117 | 6 | 0 | 0 | 120 |
-| last60d | 2026-10-07 | 0 | 241 | 6 | 0 | 0 | 266 |
-| 90d | 2026-09-07 | 0 | 337 | 7 | 0 | 0 | 358 |
-| last180d | 2026-06-09 | 0 | 545 | 9 | 0 | 0 | 602 |
-| 360d | 2025-12-11 | 0 | 902 | 18 | 0 | 0 | 1099 |
-| last720d | 2024-12-16 | 0 | 1345 | 18 | 0 | 0 | 1791 |
-
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/cxf). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+| 30d | 2026-11-08 | 0 | 123 | 11 | 0 | 0 | 127 |
+| last60d | 2026-10-09 | 0 | 238 | 11 | 0 | 0 | 273 |
+| 90d | 2026-09-09 | 0 | 334 | 12 | 0 | 0 | 365 |
+| last180d | 2026-06-11 | 0 | 545 | 14 | 0 | 0 | 609 |
+| 360d | 2025-12-13 | 0 | 908 | 23 | 0 | 0 | 1106 |
+| last720d | 2024-12-18 | 0 | 1352 | 23 | 0 | 0 | 1790 |
 
 ## Improve this data
 
@@ -72,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:19:25Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:56:03Z._
