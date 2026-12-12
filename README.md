@@ -14,12 +14,12 @@ x install cxf
 
 ## Code insight
 
-Total: **874,880** lines of code across **10032** files in the top 5 languages.
+Total: **874,903** lines of code across **10033** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 739,848 | 202,992 | 151,964 | 7763 |
-| Xml | 123,197 | 33,662 | 2,656 | 2181 |
+| Java | 739,860 | 202,994 | 151,967 | 7763 |
+| Xml | 123,208 | 33,680 | 2,656 | 2182 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
 | JavaScript | 1,827 | 609 | 320 | 26 |
@@ -46,22 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2950 · **Open PRs**: 19 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20303
+- **Releases**: 0 · **Merged PRs**: 2951 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 124 | 6 | 0 | 0 | 145 |
-| last60d | 2026-10-12 | 0 | 248 | 6 | 0 | 0 | 291 |
-| 90d | 2026-09-12 | 0 | 346 | 7 | 0 | 0 | 383 |
-| last180d | 2026-06-14 | 0 | 558 | 8 | 0 | 0 | 627 |
-| 360d | 2025-12-16 | 0 | 920 | 17 | 0 | 0 | 1124 |
-| last720d | 2024-12-21 | 0 | 1367 | 17 | 0 | 0 | 1802 |
-
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/cxf). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+| 30d | 2026-11-12 | 0 | 121 | 8 | 0 | 0 | 146 |
+| last60d | 2026-10-13 | 0 | 247 | 8 | 0 | 0 | 292 |
+| 90d | 2026-09-13 | 0 | 346 | 9 | 0 | 0 | 384 |
+| last180d | 2026-06-15 | 0 | 557 | 10 | 0 | 0 | 628 |
+| 360d | 2025-12-17 | 0 | 918 | 19 | 0 | 0 | 1125 |
+| last720d | 2024-12-22 | 0 | 1367 | 19 | 0 | 0 | 1803 |
 
 ## Improve this data
 
@@ -72,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:56:52Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:23:58Z._
