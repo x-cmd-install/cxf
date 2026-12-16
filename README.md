@@ -14,11 +14,11 @@ x install cxf
 
 ## Code insight
 
-Total: **875,586** lines of code across **10038** files in the top 5 languages.
+Total: **875,970** lines of code across **10039** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 740,543 | 203,170 | 152,063 | 7768 |
+| Java | 740,927 | 203,256 | 152,105 | 7769 |
 | Xml | 123,208 | 33,680 | 2,656 | 2182 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2962 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20316
+- **Releases**: 0 · **Merged PRs**: 2966 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20320
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 128 | 10 | 0 | 0 | 123 |
-| last60d | 2026-10-16 | 0 | 237 | 10 | 0 | 0 | 272 |
-| 90d | 2026-09-16 | 0 | 343 | 11 | 0 | 0 | 374 |
-| last180d | 2026-06-18 | 0 | 556 | 12 | 0 | 0 | 624 |
-| 360d | 2025-12-20 | 0 | 926 | 21 | 0 | 0 | 1127 |
-| last720d | 2024-12-25 | 0 | 1372 | 21 | 0 | 0 | 1808 |
+| 30d | 2026-11-16 | 0 | 122 | 10 | 0 | 0 | 127 |
+| last60d | 2026-10-17 | 0 | 239 | 10 | 0 | 0 | 276 |
+| 90d | 2026-09-17 | 0 | 346 | 11 | 0 | 0 | 378 |
+| last180d | 2026-06-19 | 0 | 559 | 12 | 0 | 0 | 628 |
+| 360d | 2025-12-21 | 0 | 930 | 21 | 0 | 0 | 1131 |
+| last720d | 2024-12-26 | 0 | 1376 | 21 | 0 | 0 | 1812 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:17Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:57:56Z._
