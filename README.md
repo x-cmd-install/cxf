@@ -14,12 +14,12 @@ x install cxf
 
 ## Code insight
 
-Total: **875,970** lines of code across **10039** files in the top 5 languages.
+Total: **876,243** lines of code across **10041** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 740,927 | 203,256 | 152,105 | 7769 |
-| Xml | 123,208 | 33,680 | 2,656 | 2182 |
+| Java | 741,176 | 203,328 | 152,149 | 7771 |
+| Xml | 123,232 | 33,680 | 2,656 | 2182 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
 | JavaScript | 1,827 | 609 | 320 | 26 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 932 · **Forks**: 1,499 · **Open issues**: 0 · **Contributors**: 260
+- **Stars**: 932 · **Forks**: 1,499 · **Open issues**: 0 · **Contributors**: 261
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2966 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20320
+- **Releases**: 0 · **Merged PRs**: 2969 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20324
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 122 | 10 | 0 | 0 | 127 |
-| last60d | 2026-10-17 | 0 | 239 | 10 | 0 | 0 | 276 |
-| 90d | 2026-09-17 | 0 | 346 | 11 | 0 | 0 | 378 |
-| last180d | 2026-06-19 | 0 | 559 | 12 | 0 | 0 | 628 |
-| 360d | 2025-12-21 | 0 | 930 | 21 | 0 | 0 | 1131 |
-| last720d | 2024-12-26 | 0 | 1376 | 21 | 0 | 0 | 1812 |
+| 30d | 2026-11-17 | 0 | 118 | 7 | 0 | 0 | 132 |
+| last60d | 2026-10-18 | 0 | 241 | 7 | 0 | 0 | 281 |
+| 90d | 2026-09-18 | 0 | 345 | 8 | 0 | 0 | 383 |
+| last180d | 2026-06-20 | 0 | 561 | 9 | 0 | 0 | 633 |
+| 360d | 2025-12-22 | 0 | 928 | 18 | 0 | 0 | 1136 |
+| last720d | 2024-12-27 | 0 | 1379 | 18 | 0 | 0 | 1816 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:57:56Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:18:24Z._
