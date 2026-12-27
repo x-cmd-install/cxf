@@ -14,12 +14,12 @@ x install cxf
 
 ## Code insight
 
-Total: **879,442** lines of code across **10068** files in the top 5 languages.
+Total: **879,774** lines of code across **10074** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 744,232 | 203,873 | 152,622 | 7790 |
-| Xml | 123,375 | 33,813 | 2,656 | 2190 |
+| Java | 744,502 | 203,949 | 152,680 | 7794 |
+| Xml | 123,437 | 33,842 | 2,656 | 2192 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
 | JavaScript | 1,827 | 609 | 320 | 26 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2994 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20357
+- **Releases**: 0 · **Merged PRs**: 2996 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20359
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 94 | 10 | 0 | 0 | 121 |
-| last60d | 2026-10-27 | 0 | 229 | 10 | 0 | 0 | 282 |
-| 90d | 2026-09-27 | 0 | 348 | 11 | 0 | 0 | 398 |
-| last180d | 2026-06-29 | 0 | 567 | 11 | 0 | 0 | 652 |
-| 360d | 2025-12-31 | 0 | 939 | 21 | 0 | 0 | 1161 |
-| last720d | 2025-01-05 | 0 | 1399 | 21 | 0 | 0 | 1841 |
+| 30d | 2026-11-27 | 0 | 91 | 8 | 0 | 0 | 92 |
+| last60d | 2026-10-28 | 0 | 225 | 8 | 0 | 0 | 248 |
+| 90d | 2026-09-28 | 0 | 342 | 9 | 0 | 0 | 382 |
+| last180d | 2026-06-30 | 0 | 565 | 9 | 0 | 0 | 634 |
+| 360d | 2026-01-01 | 0 | 941 | 19 | 0 | 0 | 1158 |
+| last720d | 2025-01-06 | 0 | 1398 | 19 | 0 | 0 | 1843 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:33:39Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:26:50Z._
