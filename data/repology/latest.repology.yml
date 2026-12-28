@@ -32,3 +32,16 @@
   categories:
     - Development/Java
   vulnerable: true
+- repo: vaur
+  srcname: apache-cxf
+  binname: apache-cxf
+  visiblename: apache-cxf
+  version: 4.1.8
+  origversion: 4.1.8-1
+  status: newest
+  summary: open source services framework
+  maintainers:
+    - mpento@aur
+  licenses:
+    - Apache-2.0
+  vulnerable: true
