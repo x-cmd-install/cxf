@@ -14,11 +14,11 @@ x install cxf
 
 ## Code insight
 
-Total: **880,106** lines of code across **10077** files in the top 5 languages.
+Total: **880,955** lines of code across **10082** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 744,822 | 204,070 | 152,777 | 7797 |
+| Java | 745,671 | 204,234 | 152,907 | 7802 |
 | Xml | 123,449 | 33,846 | 2,657 | 2192 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3006 · **Open PRs**: 25 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20369
+- **Releases**: 0 · **Merged PRs**: 3015 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20378
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 94 | 12 | 0 | 0 | 104 |
-| last60d | 2026-10-31 | 0 | 225 | 12 | 0 | 0 | 260 |
-| 90d | 2026-10-01 | 0 | 336 | 13 | 0 | 0 | 394 |
-| last180d | 2026-07-03 | 0 | 562 | 13 | 0 | 0 | 646 |
-| 360d | 2026-01-04 | 0 | 950 | 23 | 0 | 0 | 1170 |
-| last720d | 2025-01-09 | 0 | 1407 | 23 | 0 | 0 | 1851 |
+| 30d | 2026-12-01 | 0 | 99 | 8 | 0 | 0 | 114 |
+| last60d | 2026-11-01 | 0 | 232 | 8 | 0 | 0 | 270 |
+| 90d | 2026-10-02 | 0 | 345 | 9 | 0 | 0 | 404 |
+| last180d | 2026-07-04 | 0 | 571 | 9 | 0 | 0 | 656 |
+| 360d | 2026-01-05 | 0 | 957 | 19 | 0 | 0 | 1180 |
+| last720d | 2025-01-10 | 0 | 1416 | 19 | 0 | 0 | 1859 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:12:12Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:12:30Z._
