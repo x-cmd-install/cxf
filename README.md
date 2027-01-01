@@ -14,11 +14,11 @@ x install cxf
 
 ## Code insight
 
-Total: **880,955** lines of code across **10082** files in the top 5 languages.
+Total: **881,441** lines of code across **10087** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 745,671 | 204,234 | 152,907 | 7802 |
+| Java | 746,157 | 204,368 | 152,993 | 7807 |
 | Xml | 123,449 | 33,846 | 2,657 | 2192 |
 | Json | 5,950 | 0 | 0 | 30 |
 | XSL | 1,941 | 627 | 248 | 32 |
@@ -26,13 +26,13 @@ Total: **880,955** lines of code across **10082** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.9 / 10**
+Overall score: **8.3 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 - **Signed-Releases** (-1/10) — no releases found
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3015 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20378
+- **Releases**: 0 · **Merged PRs**: 3019 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20382
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 99 | 8 | 0 | 0 | 114 |
-| last60d | 2026-11-01 | 0 | 232 | 8 | 0 | 0 | 270 |
-| 90d | 2026-10-02 | 0 | 345 | 9 | 0 | 0 | 404 |
-| last180d | 2026-07-04 | 0 | 571 | 9 | 0 | 0 | 656 |
-| 360d | 2026-01-05 | 0 | 957 | 19 | 0 | 0 | 1180 |
-| last720d | 2025-01-10 | 0 | 1416 | 19 | 0 | 0 | 1859 |
+| 30d | 2026-12-02 | 0 | 96 | 9 | 0 | 0 | 118 |
+| last60d | 2026-11-02 | 0 | 230 | 9 | 0 | 0 | 274 |
+| 90d | 2026-10-03 | 0 | 349 | 10 | 0 | 0 | 408 |
+| last180d | 2026-07-05 | 0 | 575 | 10 | 0 | 0 | 660 |
+| 360d | 2026-01-06 | 0 | 959 | 20 | 0 | 0 | 1184 |
+| last720d | 2025-01-11 | 0 | 1420 | 20 | 0 | 0 | 1861 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:12:30Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:10Z._
