@@ -2,25 +2,25 @@ about:
   description: "Apache CXF"
   license: Apache-2.0
   homepage: https://cxf.apache.org
-  head: c788140
+  head: ba1cbbe
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:32:24Z
+  collectedAt: 2027-01-02T07:12:14Z
 timeline:
   created: 2014-02-19
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
   star: 932
   watcher: 80
-  fork: 1515
+  fork: 1517
   release: 0
   contributor: 264
-  pullRequest: 3927
+  pullRequest: 3932
   issue: 0
 language:
   Java: 42204462
@@ -40,63 +40,63 @@ language:
 totalBytes: 42595537
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 96
-    openPR: 9
+    mergedPR: 92
+    openPR: 13
     closedIssue: 0
     openIssue: 0
-    commit: 118
+    commit: 120
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 230
-    openPR: 9
+    mergedPR: 222
+    openPR: 13
     closedIssue: 0
     openIssue: 0
-    commit: 274
+    commit: 276
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 349
-    openPR: 10
+    mergedPR: 350
+    openPR: 13
     closedIssue: 0
     openIssue: 0
-    commit: 408
+    commit: 410
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 575
-    openPR: 10
+    mergedPR: 573
+    openPR: 14
     closedIssue: 0
     openIssue: 0
-    commit: 660
+    commit: 662
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 959
-    openPR: 20
+    openPR: 24
     closedIssue: 0
     openIssue: 0
-    commit: 1184
+    commit: 1186
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
-    mergedPR: 1420
-    openPR: 20
+    mergedPR: 1421
+    openPR: 24
     closedIssue: 0
     openIssue: 0
     commit: 1861
 total:
   release: 0
-  mergedPR: 3019
-  openPR: 22
+  mergedPR: 3020
+  openPR: 26
   closedIssue: 0
   openIssue: 0
-  commit: 20382
+  commit: 20383
 ---
 path: /home/runner/.x-repo/github.com/apache/cxf
-collectedAt: 2027-01-01T07:32:50Z
+collectedAt: 2027-01-02T07:12:39Z
 loc:
   Java:
     code: 746157
