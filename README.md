@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 932 · **Forks**: 1,515 · **Open issues**: 0 · **Contributors**: 264
+- **Stars**: 932 · **Forks**: 1,517 · **Open issues**: 0 · **Contributors**: 264
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3019 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20382
+- **Releases**: 0 · **Merged PRs**: 3020 · **Open PRs**: 26 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 20383
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 96 | 9 | 0 | 0 | 118 |
-| last60d | 2026-11-02 | 0 | 230 | 9 | 0 | 0 | 274 |
-| 90d | 2026-10-03 | 0 | 349 | 10 | 0 | 0 | 408 |
-| last180d | 2026-07-05 | 0 | 575 | 10 | 0 | 0 | 660 |
-| 360d | 2026-01-06 | 0 | 959 | 20 | 0 | 0 | 1184 |
-| last720d | 2025-01-11 | 0 | 1420 | 20 | 0 | 0 | 1861 |
+| 30d | 2026-12-03 | 0 | 92 | 13 | 0 | 0 | 120 |
+| last60d | 2026-11-03 | 0 | 222 | 13 | 0 | 0 | 276 |
+| 90d | 2026-10-04 | 0 | 350 | 13 | 0 | 0 | 410 |
+| last180d | 2026-07-06 | 0 | 573 | 14 | 0 | 0 | 662 |
+| 360d | 2026-01-07 | 0 | 959 | 24 | 0 | 0 | 1186 |
+| last720d | 2025-01-12 | 0 | 1421 | 24 | 0 | 0 | 1861 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cxf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:10Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:12:59Z._
